@@ -5,7 +5,7 @@
 ; 注意：jsDelivr CDN 缓存可能导致上游更新延迟，通常最多约 12 小时
 
 ;1、域名组（规则集）
-; PrivateTracker（Blackmatrix7）直连
+; PrivateTracker（Blackmatrix7）：直连
 ruleset=DIRECT,https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/PrivateTracker/PrivateTracker.list,86400
 ; 常见应用进程规则：直连
 ruleset=DIRECT,clash-classic:https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/applications.txt,86400
